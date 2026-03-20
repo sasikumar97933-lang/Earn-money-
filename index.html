@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Earn Daily</title>
+  <style>
+    body { font-family: Arial; text-align: center; background: #000; color: white; }
+    button { padding: 15px; font-size: 18px; margin-top: 20px; border-radius: 10px; }
+  </style>
+</head>
+<body>
+
+<h1>💰 Daily Earn Website</h1>
+<p>Play simple game & earn coins</p>
+
+<h2>Coins: <span id="coins">0</span></h2>
+
+<button onclick="earn()">Tap & Earn</button>
+
+<script>
+let coins = 0;
+
+function earn() {
+  coins += 10;
+  document.getElementById("coins").innerText = coins;
+}
+</script>
+
+</body>
+</html>
